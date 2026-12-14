@@ -1,0 +1,2 @@
+# Ea-scalper
+Take profit
